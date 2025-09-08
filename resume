@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> RESUME</title>
+    </head>
+    <body>
+        <h1><center>RESUME</center></h1>
+        <h3>NAME:</h3>
+        <P>spoorthika</P>
+        <h3>PHONE NO:</h3>
+        <P>8179082244</P>
+        <h3>MAIL ID:</h3>
+        <p>spoorthika17@gmail.com</p>
+        <h3>CARRER OBJECTIVE</h3>
+        <P>I am a quick learner looking for a job in an organisation where i can determine my capabilites and achieve the organisation's goals.</P>
+        <h3>EDUCATION</h3>
+        <table border="3">
+        <tr>
+        <th>NAME OF THE INSTITUTION</th>
+        <th>NAME OF THE BOARD</th>
+        <th>CGPA</th>
+        <th>YEAR OF PASSING</th>
+        </tr>
+        <tr>
+        <td>narayana olympiad school</td>
+        <td>board of secondary</td>
+        <td>9.8</td>
+        <td>2022-23</td>
+        </tr>
+        <tr>
+        <td>narayana junior college</td>
+        <td>board of intermediate</td>
+        <td>88.5</td>
+        <td>2024-25</td>
+        </tr>
+        </table>
+        <h3>TECHNICAL SKILLS</h3>
+        <ul>
+        <li>language: python,java</li>
+        <li>web development: html,css</li>
+        <li>data analysis: excel power BI</li>
+        </ul>
+        <h3>DECLARARTION</h3>
+        <p>I hereby declare that all the information provided in this resume is true and accurate to the best of my knowledge and belief.</p>
+    </body>
+
+</html>
